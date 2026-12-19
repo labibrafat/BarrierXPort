@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Engine-Unity%206000.3.30f1%20(IL2CPP)-222222?logo=unity&logoColor=white" alt="Unity 6000.3.30f1">
 </p>
 
-A 64-bit (`arm64-v8a`) **Unity 6** Android port of *BARRIER X*, packaged for modern Android devices that no longer support 32-bit apps.
+I loved playing *BARRIER X*, but the original release is 32-bit only, so I couldn't run it on my 64-bit Android device anymore. I ported it over to **Unity 6** as a 64-bit (`arm64-v8a`) APK so it's playable again on modern phones.
 
 ---
 
